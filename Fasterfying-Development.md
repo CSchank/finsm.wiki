@@ -40,10 +40,10 @@ up the screen. However, everything seems to be haphazardly arranged;
 States don't line up, and arrows aren't as straight or beautifully
 curved as they should've been.
 
-Fortunately, finsm comes with a "snap-to-grid" command that attempts
-to line up arrows and states uniformly. Pressing the grid button
-at the bottom-right of the screen invokes this command. Give it 
-a go and watch the magic happen!
+Fortunately, finsm comes with a "snap-to-grid" command that lines up arrows and 
+states uniformly when moving them around. Pressing the grid button
+at the bottom-right of the screen toggles this command. Give it 
+a go, move around some states and arrows, and watch the magic happen!
 
 ## I <3 Keybindings
 Usually, a development environment has keyboard shortcuts for 
