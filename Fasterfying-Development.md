@@ -7,7 +7,7 @@ still not satisfied. Some things should be less of a hassle.
 
 Look no further! You've come to the right place!
 
-## Why all the arrows..?
+## Why all the arrows..? (Read: Multiple transitions per arrow)
 Let's say you have multiple transitions that goes from State A 
 to State B, and you've drawn many arrows between these two states.
 You quickly realize that the arrows are slowly crowding the screen.
