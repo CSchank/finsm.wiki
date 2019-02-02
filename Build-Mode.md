@@ -45,8 +45,7 @@ figured out the LaTeX rendering if you've tried editing states first :)
 
 ## Selection, Moving, Deleting
 ### Selecting states
-To select a state, click near the edges of a state (Do not click near the state
-label, or you will be editing instead of selecting the state!). You can tell
+To select a state, click near the edges of a state. You can tell
 if you've selected a state when the state lights up in blue, as in the following
 image:
 [[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/select.png|alt=select]]
