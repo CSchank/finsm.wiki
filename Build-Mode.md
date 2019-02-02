@@ -49,7 +49,7 @@ To select a state, click near the edges of a state (Do not click near the state
 label, or you will be editing instead of selecting the state!). You can tell
 if you've selected a state when the state lights up in blue, as in the following
 image:
-[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/select.png|alt=drag]]
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/select.png|alt=select]]
 
 There are three actions you can take after selecting the state:
 + Moving: Simply drag the selected state to your desired position on the screen
@@ -68,7 +68,7 @@ the space in between these two.
 ### Selecting arrows
 To select a state transition arrow, click the arrowhead. You will know if it's 
 selected when dotted lines appear, joined by a central red dot, as in the following image:
-[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/select.png|alt=drag]]
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/arrowselect.png|alt=arrowselect]]
 
 There are two actions you can take after selecting an arrow:
 + Moving: Drag the red point in any direction. This adjusts the curvature of the arrow,
