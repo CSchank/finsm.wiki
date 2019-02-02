@@ -31,8 +31,8 @@ a self-loop will be created.
 
 ## Editing
 ### Editing transition label
-To modify a transition, click on the label you wish to change. The rendered 
-LaTeX will switch to a textbox. Simply type in the new label you want your
+To modify a transition, hold SHIFT and click on the label you wish to change. 
+The rendered LaTeX will switch to a textbox. Simply type in the new label you want your
 transition to have. When you are done, hit the ENTER key to exit, and your
 newly-made changes will be saved.
 
@@ -60,10 +60,6 @@ There are three actions you can take after selecting the state:
   final helps you to verify your state machine when you test it, and IT WILL SHOW
   UP AS FINAL AS WELL WHEN EXPORTED (More on exporting later). Hit the F button to
   toggle states between final and non-final
-
-Note: Selecting states may be difficult, because you may accidentally press the 
-state label, or the circular (+) that is used for adding transitions. Try to select
-the space in between these two.
 
 ### Selecting arrows
 To select a state transition arrow, click the arrowhead. You will know if it's 
