@@ -8,9 +8,9 @@ new features appear at the bottom of the screen. It's time to
 take a look at them.
 
 ## Tapes
-At the bottom left, we see what looks like some array of characters:
-<insert image>
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/simdata.png|alt=simdata]]
 
+At the bottom left, we see what looks like some array of characters.
 These are what we call "tapes", which will be used as the test input
 to your state machine. For now, we will explore how to work with 
 these tapes.
@@ -25,9 +25,9 @@ It's time to run a simulation with the selected tape. Press the
 RIGHT-ARROW key on your keyboard. Now you will notice two things: The
 states highlighted in **bold** above has changed, and the vertical
 bar on the current tape has advanced its position:
-<insert image>
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/advanced.png|alt=advanced]]
 
-You've successfully simulated a character input from the tape: To scrub
+You've successfully simulated a character input from the tape! To scrub
 through the entire tape and complete the test, continue pressing the 
 RIGHT-ARROW key until the vertical bar reaches the end.
 
@@ -38,7 +38,7 @@ with two icons, but no tape input.
 
 To edit tapes, click the *pencil* icon. This will replace the current
 menu with a keyboard, and the current tape you are editing:
-<insert image>
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/keyboard.png|alt=keyboard]]
 
 The keyboard lists all available transitions that you can enter on your
 tape. Hit the corresponding key on your keyboard to insert the character
