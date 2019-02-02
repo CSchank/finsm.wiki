@@ -14,7 +14,8 @@ Be sure to check each page out, especially if you're still
 new to using `finsm.io`!
 
 ### Questions, Comments or Feedback?
-You can submit an issue via our [issue tracker!](https://github.com/CSchank/finsm/issues)
+You can submit an issue via our [issue tracker](https://github.com/CSchank/finsm/issues),
+especially if you think you've discovered a bug.
 Alternatively, you can directly contact finsm's authors (listed below).
 If you would like to contribute to `finsm.io`, we are accepting pull
 requests as well.
