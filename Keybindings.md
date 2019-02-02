@@ -24,6 +24,5 @@ RIGHT-ARROW | Advance to next character on tape. <sup>S</sup>
 CTRL+Z | Undo last action. <sup>U</sup>
 CTRL+SHIFT+Z | Redo last action. <sup>U</sup>
 SHIFT-LEFTCLICK | Create new state, or select labels for edit. <sup>B</sup>
-ENTER | Save and close editing label. <sup>B</sup>
-      | Save and close current tape. <sup>S</sup>
+ENTER | Save and close editing label. <sup>B</sup> <br> Save and close current tape. <sup>S</sup>
 BACKSPACE | Remove rightmost tape character. <sup>S</sup>
