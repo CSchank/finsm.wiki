@@ -15,9 +15,11 @@ To create a transition arrow between two states (or a self-loop to one state),
 start by hovering over the edge of the source state. A circular (+) button
 will show up to indicate that an arrow will be adding starting at the current
 state:
-<insert image>
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/hover.png|alt=hover]]
+
 Next, hold down the left mouse button to begin creating an arrow:
-<insert image>
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/drag.png|alt=drag]]
+
 Keeping the mouse button held down, drag your mouse over top of another state.
 The state will light up in a bold blue line to indicate that the arrow will be
 attached there. To create the arrow, simply let go of the mouse button. A new
@@ -47,7 +49,8 @@ To select a state, click near the edges of a state (Do not click near the state
 label, or you will be editing instead of selecting the state!). You can tell
 if you've selected a state when the state lights up in blue, as in the following
 image:
-<insert image>
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/select.png|alt=drag]]
+
 There are three actions you can take after selecting the state:
 + Moving: Simply drag the selected state to your desired position on the screen
 + Deleting: Hitting the D button on your keyboard will wipe the selected state from
@@ -65,7 +68,8 @@ the space in between these two.
 ### Selecting arrows
 To select a state transition arrow, click the arrowhead. You will know if it's 
 selected when dotted lines appear, joined by a central red dot, as in the following image:
-<insert image>
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/select.png|alt=drag]]
+
 There are two actions you can take after selecting an arrow:
 + Moving: Drag the red point in any direction. This adjusts the curvature of the arrow,
   and the direction of the curvature.
