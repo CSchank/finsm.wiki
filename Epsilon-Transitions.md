@@ -1,7 +1,7 @@
 # Epsilon Transitions
 Epsilon transitions are an optional feature of Non-deterministic Finite Automata 
 which constitute a transition that is always taken. For example:
-[[/images/aplusb.png[Kleene a+b]]
+[/images/aplusb.png[Kleene a+b]]
 
 ## Creating an epsilon transition
 To create an epsilon transition in finsm, simply create a transition arrow between
