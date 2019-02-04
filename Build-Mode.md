@@ -37,7 +37,9 @@ transition to have. When you are done, hit the ENTER key to exit, and your
 newly-made changes will be saved.
 
 Oh, did I say something about rendering LaTeX? That's right, you can enter
-LaTeX expressions and finsm will render that for you!
+LaTeX expressions and finsm will render that for you! Our LaTeX rendering is
+done with [MathJax](https://www.mathjax.org/), so anything they support, we
+support! Note that you _do not_ have to surround your symbols with `$` or `$$`.
 
 ### Editing state labels
 This will be exactly the same as editing transition labels. But you probably
