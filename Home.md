@@ -1,7 +1,7 @@
 Welcome to the finsm wiki!
 
 The wiki pages will contain helpful information on how
-to use [`finsm.io`](finsm.io) to effectively construct and test your
+to use [`finsm.io`](https://finsm.io) to effectively construct and test your
 finite state machines, and on how to navigate the interface.
 
 The wiki is roughly divided into the following subsections:
