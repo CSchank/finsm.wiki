@@ -4,8 +4,8 @@ finsm starts with)
 
 Alright, you think you've got the perfect state machine, now
 it's time to test it! When you switch over to the Simulate mode,
-new features appear at the bottom of the screen. It's time to
-take a look at them.
+new features appear at the bottom of the screen. It's time
+to take a look at them.
 
 ## Tapes
 [[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/simdata.png|alt=simdata]]
@@ -64,3 +64,28 @@ thing you can do to states is to mark which states you are starting
 your machine with, i.e. the start states. Clicking on any state
 toggles whether they are start states or not. Start states are indicated
 with a **bold** outline.
+
+
+## Machine Selection
+In addition to switching between modes in finsm, we can simulate
+different machines. More specifically, we get to select between
+DFAs and NFAs from the top-left of the screen:
+
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/simMachine.png|alt=simMachine]]
+
+Select the type of machine according to what you need. Note that
+depending on which machine type is selected, the mathematical
+description below will show the corresponding definition of the
+machine.
+
+## Error Reporting
+finsm will also report on errors in your machine if any has been
+made in Build mode. For example, if you've missed a transition in
+your DFA, you will see an error report indicating the type of error,
+and the problematic state:
+
+[[https://raw.githubusercontent.com/wiki/CSchank/finsm/images/errorsim.png|alt=errorsim]]
+
+We see that we forgot to add a transition for 0 in state q2. The
+error report tells us that we've missed a transition, and to check
+state q2. Neat!
