@@ -24,7 +24,7 @@ Operations on transitions (arrows):
 + Move: Left-Click the arrow, then drag the blue dot
 + Delete: Left-Click the arrow and press D
 
-## Simulation Mode
+## Simulate Mode
 See: [Simulate-Mode](Simulate-Mode)
 
 Test your state machine here. The main areas to customize your
