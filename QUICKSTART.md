@@ -5,7 +5,7 @@ links in the corresponding subsections to the more detailed
 guide pages in this wiki.
 
 ## Build Mode
-See: [Build-Mode](../wiki/Build-Mode)
+See: [Build-Mode](Build-Mode)
 
 Create and edit your state machine here. The two primary
 objects you can manipulate are *states* and *transition arrows*.
@@ -16,7 +16,7 @@ Operations on states:
 + Move: Left-Click the state, then drag
 + Delete: Left-Click the state and press D
 
-Operation on transitions (arrows):
+Operations on transitions (arrows):
 + Create new transition: Hover your mouse on the edge of a state
   When a '+' icon appears, drag to another state
 + Self-loops: Same as above, but just drag back to your initial state
@@ -25,5 +25,42 @@ Operation on transitions (arrows):
 + Delete: Left-Click the arrow and press D
 
 ## Simulation Mode
-See: [Simulate-Mode-Mode](Simulate-Mode)
+See: [Simulate-Mode](Simulate-Mode)
 
+Test your state machine here. The main areas to customize your
+test are *selecting start states*, *changing machine types* and
+*modifying tapes*.
+
+Changing machine types can be done by selecting the machine
+you want on the top left of your screen.
+
+Selecting start states work on a toggle basis:
++ If your machine is an NFA, pressing a state will toggle
+  on/off the start state. A black outline indicates the
+  state is a start state.
++ Only one state can be a start state for DFAs, so pressing
+  a state will automatically make that state a start state.
+
+Tapes are where you enter input and run it on your machine.
++ Creating a new tape: Press the + button on the bottom of
+  all tapes.
++ Deleting a tape: Press the trash icon to the right
+  of the desired tape
++ Modifying a tape: Press the pencil icon to the right of
+  the desired tape. Enter input according to the LaTeX
+  keyboard displayed. Delete input by pressing backspace.
+  
+## Misc.
+See: [Keybindings](Keybindings), [Epsilon-Transitions](Epsilon-Transitions)
+and [Fasterfying-Development](Fasterfying-Development)
+
++ Undo and Redo are supported. Press Ctrl+Z/Ctrl+Shift+Z
+  respectively.
++ Snap-to-grid mode allows you to arrange states and arrows
+  neatly. Press the grid button on the bottom right of 
+  your screen.
++ Arrows can have more than one transitions. Separate state
+  labels with commas, e.g. "1, 2".
++ Arrows accept epsilon transitions. Enter "\\epsilon" on
+  the transition label.
+   
