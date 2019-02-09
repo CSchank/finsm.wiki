@@ -5,7 +5,7 @@ links in the corresponding subsections to the more detailed
 guide pages in this wiki.
 
 ## Build Mode
-See: [Build-Mode](../Build-Mode.md)
+See: [Build-Mode](../Build-Mode)
 
 Create and edit your state machine here. The two primary
 objects you can manipulate are *states* and *transition arrows*.
@@ -25,5 +25,5 @@ Operation on transitions (arrows):
 + Delete: Left-Click the arrow and press D
 
 ## Simulation Mode
-See: [Simulate-Mode-Mode](../Simulate-Mode.md)
+See: [Simulate-Mode-Mode](../Simulate-Mode)
 
