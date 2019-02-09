@@ -9,6 +9,7 @@ The wiki is roughly divided into the following subsections:
 + Simulating mode
 + Export mode
 + Miscellaneous features, tips and tricks
++ A [quickstart](../QUICKSTART.md) guide
 
 Be sure to check each page out, especially if you're still
 new to using `finsm.io`!
