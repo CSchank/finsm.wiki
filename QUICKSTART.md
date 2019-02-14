@@ -50,6 +50,17 @@ Tapes are where you enter input and run it on your machine.
   the desired tape. Enter input according to the LaTeX
   keyboard displayed. Delete input by pressing backspace.
   
+## Export Mode
+See: [Export-Mode](Export-Mode)
+
+Export your state machine here. This follows a three-step
+process:
+
+1. Select the export format you want.
+2. Press the Export Button (Or fix mistakes in your machine
+   if there is an error, and you can't export)
+3. Copy the code that pops up into your corresponding document.
+
 ## Misc.
 See: [Keybindings](Keybindings), [Epsilon-Transitions](Epsilon-Transitions)
 and [Fasterfying-Development](Fasterfying-Development)
