@@ -16,13 +16,13 @@ The list of superscripts are:
 
 **Key** | **Description**
 --------|------------
-B | Switches to build mode. <sup>U</sup>
-S | Switches to simulate mode. <sup>U</sup>
 D | Delete selected transition/state. <sup>B</sup>
 G | Snap-to-grid command. <sup>B</sup>
 RIGHT-ARROW | Advance to next character on tape. <sup>S</sup>
-CTRL+Z | Undo last action. <sup>U</sup>
-CTRL+SHIFT+Z | Redo last action. <sup>U</sup>
+CTRL+Z | Undo last action (Windows / Linux). <sup>U</sup>
+CTRL+Y | Redo last action (Windows / Linux). <sup>U</sup>
+CMD+Z | Redo last action (macOS). <sup>U</sup>
+CMD+SHIFT+Z | Redo last action (macOS). <sup>U</sup>
 SHIFT-LEFTCLICK | Create new state, or select labels for edit. <sup>B</sup>
 ENTER | Save and close editing label. <sup>B</sup> <br> Save and close current tape. <sup>S</sup>
 BACKSPACE | Remove rightmost tape character. <sup>S</sup>
