@@ -5,7 +5,7 @@ links in the corresponding subsections to the more detailed
 guide pages in this wiki.
 
 ## Build Mode
-See: [Build-Mode](Build-Mode)
+See: [Build-Mode](https://github.com/CSchank/finsm/wiki/Build-Mode)
 
 Create and edit your state machine here. The two primary
 objects you can manipulate are *states* and *transition arrows*.
@@ -25,7 +25,7 @@ Operations on transitions (arrows):
 + Delete: Left-Click the arrow and press D
 
 ## Simulate Mode
-See: [Simulate-Mode](Simulate-Mode)
+See: [Simulate-Mode](https://github.com/CSchank/finsm/wiki/Simulate-Mode)
 
 Test your state machine here. The main areas to customize your
 test are *selecting start states*, *changing machine types* and
@@ -51,7 +51,7 @@ Tapes are where you enter input and run it on your machine.
   keyboard displayed. Delete input by pressing backspace.
   
 ## Export Mode
-See: [Export-Mode](Export-Mode)
+See: [Export-Mode](https://github.com/CSchank/finsm/wiki/Export-Mode)
 
 Export your state machine here. This follows a three-step
 process:
@@ -62,8 +62,8 @@ process:
 3. Copy the code that pops up into your corresponding document.
 
 ## Misc.
-See: [Keybindings](Keybindings), [Epsilon-Transitions](Epsilon-Transitions)
-and [Fasterfying-Development](Fasterfying-Development)
+See: [Keybindings](https://github.com/CSchank/finsm/wiki/Keybindings), [Epsilon-Transitions](https://github.com/CSchank/finsm/wiki/Epsilon-Transitions)
+and [Fasterfying-Development](https://github.com/CSchank/finsm/wiki/Fasterfying-Development)
 
 + Undo and Redo are supported. Press Ctrl+Z/Ctrl+Shift+Z
   respectively.
