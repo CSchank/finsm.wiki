@@ -15,6 +15,7 @@ Operations on states:
 + Modify label: Shift-Click the state label
 + Move: Left-Click the state, then drag
 + Delete: Left-Click the state and press D
++ Make final state: Select existing state and press F
 
 Operations on transitions (arrows):
 + Create new transition: Hover your mouse on the edge of a state
