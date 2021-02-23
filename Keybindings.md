@@ -24,5 +24,5 @@ CTRL+Y | Redo last action (Windows / Linux). <sup>U</sup>
 CMD+Z | Redo last action (macOS). <sup>U</sup>
 CMD+SHIFT+Z | Redo last action (macOS). <sup>U</sup>
 SHIFT-LEFTCLICK | Create new state, or select labels for edit. <sup>B</sup>
-ENTER | Save and close editing label. <sup>B</sup> <br> Save and close current tape. <sup>S</sup>
+ENTER | Save and close editing label. <sup>B</sup> <br> Edit a selected state or transition label <sup>B</sup> <br> Save and close current tape. <sup>S</sup>
 BACKSPACE | Remove rightmost tape character. <sup>S</sup>
